@@ -357,6 +357,20 @@ My AR application was finally running on my Google Pixel 7 Pro! yay!
 - Place apk on your phone ( you must allow installation of apps from unknown sources)
 - When app starts, allow it to use your camera. This is necessary for AR.
 
+## Dec 5, 2026
+
+After my recent commits to fix the explosions on my Google Pixel 7 Pro, I am getting this 16K information dialog
+when I start the application.
+
+![](./16k-message.png)
+
+Apparently the resolution steps are:
+
+1. Install **Unity 2022.3.62f3** via Unity Hub and open the project with it.
+2. Bump `com.unity.xr.arcore` and `com.unity.xr.arfoundation` to **5.2.2** in `Packages/manifest.json`.
+3. Rebuild and reinstall. The dialog should stop appearing.
+
+I will do this shortly
 
 ## Conclusion
 
